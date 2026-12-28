@@ -1,4 +1,4 @@
-# Promofy Booking
+# Calendar Booking
 
 A Next.js App Router scheduling app with a server-verified Firebase session.
 
